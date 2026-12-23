@@ -138,7 +138,8 @@
     /* Product cards */
     .products-section { background: #fff; }
     .product-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; align-items: stretch; }
-    .chicken-product-grid, .egg-product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .chicken-product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .egg-product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .chicken-gallery { display: grid; grid-template-columns: 2fr 1fr; gap: 14px; margin-bottom: 30px; }
     .chicken-gallery img { width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius); }
     .chicken-gallery-main { min-height: 420px; overflow: hidden; border-radius: var(--radius); }
@@ -152,6 +153,8 @@
     .product-card:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
     .product-image { position: relative; height: 208px; overflow: hidden; background: #edf2eb; }
     .product-image img { width: 100%; height: 100%; object-fit: cover; transition: transform .55s ease; }
+    .banga-product-image { background: #fff; }
+    .banga-product-image img { object-fit: contain; padding: 8px; }
     .product-card:hover .product-image img { transform: scale(1.055); }
     .product-card-body { display: flex; min-height: 310px; flex-direction: column; padding: 22px; }
     .product-card h3 { margin-bottom: 9px; font-size: 1.28rem; letter-spacing: -.03em; }
@@ -442,6 +445,18 @@
               <p>Extra big, mature 8 weeks old broiler chicken. Very fat, heavy weight, best for parties and bulk buyers.</p>
               <div class="price">₦20,000</div>
               <a class="button button-green whatsapp-link" data-message="Hello G-Farms, I would like to order a Broiler Chicken - 8 Weeks for ₦20,000." href="https://wa.me/2348161319435">Order Now</a>
+            </div>
+          </article>
+          <article class="product-card unavailable-card fade-in">
+            <div class="product-image banga-product-image">
+              <span class="badge">Unavailable</span>
+              <img src="banga-red-palm-oil.png" alt="Banga Red Palm Oil in its original transparent container" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <h3>Banga Red Palm Oil</h3>
+              <p>Quality red palm oil, carefully packaged to preserve its natural appearance and freshness.</p>
+              <p class="unavailable-label">Currently unavailable</p>
+              <button class="button" type="button" disabled>Unavailable</button>
             </div>
           </article>
         </div>
